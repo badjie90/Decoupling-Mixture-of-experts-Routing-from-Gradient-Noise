@@ -4,7 +4,7 @@
 
 
 
-# SEAS-GMoE: Semi-Supervised, Zero-Shot, and OOD-Aware Mixture of Experts
+###  Semi-Supervised, Zero-Shot, and OOD-Aware Mixture of Experts
 
 This repository contains an experimental end-to-end implementation of a
 feature-space Mixture-of-Experts (MoE) pipeline for three image-classification
